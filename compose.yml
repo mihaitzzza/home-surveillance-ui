@@ -1,0 +1,9 @@
+services:
+  ui:
+    build:
+      context: .
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "3000:80"

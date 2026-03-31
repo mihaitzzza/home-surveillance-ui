@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Home Surveillance">
+  <rect width="512" height="512" rx="138" fill="#f4efe7" />
+  <rect x="80" y="128" width="352" height="236" rx="74" fill="#2f567c" />
+  <circle cx="256" cy="246" r="82" fill="#d7e4ef" />
+  <circle cx="256" cy="246" r="39" fill="#112033" />
+  <circle cx="368" cy="186" r="26" fill="#c25b2e" />
+  <path d="M144 410h224" stroke="#7a4a1f" stroke-linecap="round" stroke-width="30" />
+</svg>
